@@ -1,0 +1,30 @@
+{
+  "id": "narrator-log",
+  "category": "lore",
+  "categoryLabel": "ЛОГ ROOT",
+  "code": "ARC-ROOT-LOG",
+  "name": "Неотредактированный лог Рассказчика",
+  "aliases": ["narrator-log", "лог рассказчика"],
+  "role": "Дополнительный защищённый файл (доступен командой open narrator-log после входа)",
+  "faction": "Неустановленный источник",
+  "location": "Закрытый узел Архива",
+  "firstAppearance": "Глава 15 (вырезанная запись)",
+  "status": "ПОВРЕЖДЁННЫЙ ФАЙЛ",
+  "statusTone": "missing",
+  "clearance": "ROOT // ОБЗОР",
+  "avatarSeed": {
+    "color": "#c77dff",
+    "shape": "circle",
+    "symbol": "RL"
+  },
+  "shortDesc": "Второй пример файла, который открывается через GET /content?id=narrator-log с Bearer-токеном.",
+  "bio": "В режиме root все файлы из массива allowedContent отображаются в команде ls и открываются по запросу к серверу. Вы можете добавлять сколько угодно файлов в папку content/ приватного репозитория и перечислять их ID в config/access.json.",
+  "quote": "«Вы всё ещё уверены, что это просто книга?»",
+  "stats": [
+    { "label": "Целостность записи", "value": 74 },
+    { "label": "Опасность знания", "value": 100 }
+  ],
+  "tags": ["Рассказчик", "Запись", "ARG"],
+  "relations": [],
+  "spoiler": "Поменяйте текст на следующую подсказку или пароль к следующему этапу."
+}

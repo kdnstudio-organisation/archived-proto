@@ -1,0 +1,24 @@
+{
+  "_note": "ШАБЛОН! Обязательно замените commandHash, login и passwordHash на свои через: node tools/generate-hash.mjs",
+  "gates": [
+    {
+      "id": "gate-example",
+      "commandHash": "sha256:d00097af0a034b0f0fb57bff767f706f:55e7519ac8e8796d62f65455c6c7b7037addf190e0b0535cc9beb3ffd2ac27b7",
+      "prompt": "[sudo] login for nameless-archive:",
+      "passwordPrompt": "Password:",
+      "roleLabel": "root",
+      "accounts": [
+        {
+          "login": "EXAMPLE_LOGIN",
+          "passwordHash": "pbkdf2:100000:dd4ef273cfd78828271e060b2cb8f7b3:hnVjUaHbwdL+OVwaO4WCIFozmKErMTvJpRsz2Wb7kwg=",
+          "redirectUrl": null,
+          "defaultContent": "sector-13",
+          "allowedContent": [
+            "sector-13",
+            "narrator-log"
+          ]
+        }
+      ]
+    }
+  ]
+}
